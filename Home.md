@@ -1,7 +1,9 @@
-General information about our project:
-this application should read the current electricity price from this JSON file [API awattar](https://api.awattar.de/v1/marketdata) and display it in an html file.
+# General information about this idea:
+this application should display the current electricity price in a html file;
 
-Here you will finde some informations about this aWATTar API: [description aWATTar API](https://www.awattar.de/services/api).
+based on the provide information on this `JSON` file, [API aWATTar](https://api.awattar.de/v1/marketdata)
+[description aWATTar API](https://www.awattar.de/services/api).
+
 ``
 
 
