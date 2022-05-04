@@ -6,10 +6,8 @@ based on the provide information on this `JSON` file: [API aWATTar](https://api.
 [description aWATTar API](https://www.awattar.de/services/api).
 
 Response information provided by aWATTar:
-`RESPONSE
-Beispiel
-
-{
+RESPONSE Beispiel:
+`{
   "object": "list",
   "data": [{
 
@@ -21,7 +19,6 @@ Beispiel
 
     // Marktprice in Euro/MWh, exkl. USt.
     "marketprice": 42.09,
-
     "unit": "Eur/MWh" },
     ...
   ]
